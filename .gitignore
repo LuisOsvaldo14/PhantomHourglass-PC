@@ -1,0 +1,37 @@
+# ROMs & extracted/generated copyrighted material - never commit
+rom/
+Rom/
+*.nds
+*.sav
+*.dsv
+*.bin
+arm7.bin
+arm9.bin
+extracted/
+out/
+src/PH.Generated/
+
+# Local user configuration (defaults are built-in)
+graphics.cfg
+*.cfg
+
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.nupkg
+*.snupkg
+*.log
+*.pdb
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db

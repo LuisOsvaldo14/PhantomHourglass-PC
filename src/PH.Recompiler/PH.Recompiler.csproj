@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>PH.Recompiler</RootNamespace>
+    <AssemblyName>PH.Recompiler</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PH.RomTools\PH.RomTools.csproj" />
+    <ProjectReference Include="..\PH.Runtime\PH.Runtime.csproj" />
+  </ItemGroup>
+</Project>

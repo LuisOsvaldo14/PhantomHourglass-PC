@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>PH.Runtime</RootNamespace>
+    <AssemblyName>PH.Runtime</AssemblyName>
+    <ApplicationIcon>Assets\ph_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\ph_icon.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PH.RomTools\PH.RomTools.csproj" />
+  </ItemGroup>
+</Project>
